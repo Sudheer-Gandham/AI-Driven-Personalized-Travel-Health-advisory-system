@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Health Mate - Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+        <div class="top-nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">🏥</div>
+                <span class="nav-title">TRAVEL HEALTH MATE</span>
+            </div>
+            <nav class="top-nav-menu">
+                <a href="#" class="nav-btn active" data-page="dashboard">
+                    <span class="nav-icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#advisory" class="nav-btn" data-page="advisory">
+                    <span class="nav-icon">📅</span>
+                    <span>Health Advisory</span>
+                </a>
+                <a href="#ai-predictions" class="nav-btn" data-page="ai-predictions">
+                    <span class="nav-icon">🤖</span>
+                    <span>AI Predictions</span>
+                </a>
+                <a href="#statistics" class="nav-btn" data-page="statistics">
+                    <span class="nav-icon">📈</span>
+                    <span>Statistics</span>
+                </a>
+                <a href="#analytics" class="nav-btn" data-page="analytics">
+                    <span class="nav-icon">📉</span>
+                    <span>Analytics</span>
+                </a>
+                <a href="#profile" class="nav-btn" data-page="profile">
+                    <span class="nav-icon">⚙️</span>
+                    <span>Profile</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <div class="logo-icon">👑</div>
+                <h2>TRAVEL HEALTH</h2>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <a href="#" class="menu-item active">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#advisory" class="menu-item">
+                    <span class="icon">📅</span>
+                    <span>Health Advisory</span>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#ai-predictions" class="menu-item">
+                    <span class="icon">🤖</span>
+                    <span>AI Predictions</span>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#statistics" class="menu-item">
+                    <span class="icon">📈</span>
+                    <span>Statistics</span>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#analytics" class="menu-item">
+                    <span class="icon">📉</span>
+                    <span>Analytics</span>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#profile" class="menu-item">
+                    <span class="icon">⚙️</span>
+                    <span>Profile Settings</span>
+                    <span class="arrow">›</span>
+                </a>
+            </nav>
+            
+            <div class="invoice-card">
+                <h3>HEALTH ADVISORY</h3>
+                <p>Get Personalized Travel Health Information</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Quick Access Card -->
+                <div class="analytics-card">
+                    <div class="card-header">
+                        <div class="icon-badge">🏥</div>
+                        <h3>TRAVEL HEALTH MATE</h3>
+                    </div>
+                    <div class="welcome-text">
+                        <p>Your comprehensive travel health companion</p>
+                    </div>
+                </div>
+
+                <!-- Visit Statistics Section -->
+                <div class="statistics-card" id="visitStatistics">
+                    <h3>📊 Visit Statistics - 2024</h3>
+                    <div class="stats-mini-grid">
+                        <div class="mini-stat">
+                            <div class="mini-stat-number">15,687</div>
+                            <div class="mini-stat-label">Total Visits</div>
+                            <div class="mini-stat-growth positive">+10.4%</div>
+                        </div>
+                        <div class="mini-stat">
+                            <div class="mini-stat-number">4.5⭐</div>
+                            <div class="mini-stat-label">Avg Rating</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Disease Outbreaks Analytics Section -->
+                <div class="analytics-card full-width" id="diseaseAnalytics">
+                    <h3>📉 Recent Disease Outbreaks</h3>
+                    <div id="outbreaksPreview" class="outbreaks-preview">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Form Section (Hidden by default) -->
+            <section class="form-section" id="advisory" style="display: none;">
+                <h2>Plan Your Healthy Journey</h2>
+                <form id="travelForm">
+                    <!-- Personal Information -->
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age_group">Age Group</label>
+                        <select id="age_group" name="age_group" required>
+                            <option value="">Select Age Group</option>
+                            <option value="Child (0-12)">Child (0-12)</option>
+                            <option value="Teenager (13-19)">Teenager (13-19)</option>
+                            <option value="Adult (20-59)">Adult (20-59)</option>
+                            <option value="Senior (60+)">Senior (60+)</option>
+                        </select>
+                    </div>
+
+                    <!-- Destination Information -->
+                    <div class="form-group">
+                        <label for="country">Country</label>
+                        <select id="country" name="country" required>
+                            <option value="">Select Country</option>
+                            {% for country in countries %}
+                            <option value="{{ country.name }}">{{ country.name }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <select id="destination" name="destination" required disabled>
+                            <option value="">Select Country First</option>
+                        </select>
+                    </div>
+
+                    <!-- Trip Details -->
+                    <div class="form-group">
+                        <label for="trip_duration">Trip Duration (days)</label>
+                        <input type="number" id="trip_duration" name="trip_duration" min="1" max="365" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="season">Travel Season</label>
+                        <select id="season" name="season" required>
+                            <option value="">Select Season</option>
+                            <option value="Spring">Spring (Mar-May)</option>
+                            <option value="Summer">Summer (Jun-Aug)</option>
+                            <option value="Fall">Fall (Sep-Nov)</option>
+                            <option value="Winter">Winter (Dec-Feb)</option>
+                        </select>
+                    </div>
+
+                    <!-- Health Information -->
+                    <div class="form-group">
+                        <label for="health_conditions">Pre-existing Health Conditions</label>
+                        <select id="health_conditions" name="health_conditions" multiple size="5">
+                            {% for condition in health_conditions %}
+                            <option value="{{ condition }}">{{ condition }}</option>
+                            {% endfor %}
+                        </select>
+                        <small>Hold Ctrl/Cmd to select multiple</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="medications">Current Medications</label>
+                        <select id="medications" name="medications" multiple size="5">
+                            <option value="none">None</option>
+                            <option value="antibiotics">Antibiotics</option>
+                            <option value="blood_thinners">Blood Thinners (Warfarin, Aspirin)</option>
+                            <option value="insulin">Insulin</option>
+                            <option value="blood_pressure">Blood Pressure Medications</option>
+                            <option value="immunosuppressants">Immunosuppressants</option>
+                            <option value="antimalarials">Antimalarials</option>
+                            <option value="contraceptives">Oral Contraceptives</option>
+                            <option value="antidepressants">Antidepressants</option>
+                            <option value="steroids">Steroids</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <small>Hold Ctrl/Cmd to select multiple</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="allergies">Known Allergies</label>
+                        <textarea id="allergies" name="allergies" rows="3" placeholder="List any allergies (food, medication, environmental)"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="special_concerns">Special Concerns</label>
+                        <textarea id="special_concerns" name="special_concerns" rows="3" placeholder="Any special health concerns or requirements?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Generate Health Advisory</button>
+                </form>
+            </section>
+
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2>Your Personalized Travel Health Advisory</h2>
+                <div id="advisory-content"></div>
+            </section>
+
+            <div class="loading" id="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Generating your personalized advisory...</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
