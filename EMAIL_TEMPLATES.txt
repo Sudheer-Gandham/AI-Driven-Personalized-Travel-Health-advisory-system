@@ -1,0 +1,348 @@
+"""
+Professional Email Templates for Sending Project Documentation
+"""
+
+# ============================================================================
+# EMAIL TEMPLATE 1: Sending to Project Guide/Supervisor
+# ============================================================================
+
+SUBJECT: Submission of Project Report - AI-Driven Travel Health Advisory System
+
+Dear [Guide Name],
+
+I hope this email finds you well.
+
+I am writing to submit my B.Tech project report titled "AI-Driven Personalized Travel Health Advisory System" for your review and evaluation.
+
+Project Details:
+- Student Name: Sudheer Gandham
+- Hall Ticket No: [Your Roll Number]
+- Department: Computer Science and Engineering
+- Academic Year: 2024-2025
+- Project Type: Final Year B.Tech Project
+
+The attached document includes:
+1. Complete 80-page project report in JNTU format
+2. All required sections including Introduction, Literature Survey, System Design, Implementation, Testing, and Results
+3. Comprehensive diagrams (Use Case, DFD, ER Diagrams, Architecture)
+4. Complete code documentation and test results
+5. References and Appendix
+
+Key Highlights of the Project:
+• Implemented AI/ML models with 85%+ accuracy (Random Forest)
+• Developed RAG-based prediction system using LangChain and ChromaDB
+• Created comprehensive travel health advisory platform
+• Integrated real-time weather and disease outbreak tracking
+• Successfully deployed and tested the complete system
+
+Attachments:
+1. JNTU_Project_Report_Travel_Health_Advisory_System.docx (80 pages)
+2. Project_Presentation.pptx (if applicable)
+
+I have ensured that all JNTU guidelines and formatting standards have been followed. I am available for any clarifications or modifications you may require.
+
+Thank you for your continuous guidance and support throughout this project.
+
+Looking forward to your valuable feedback.
+
+Respectfully yours,
+Sudheer Gandham
+Hall Ticket No: [Your Roll Number]
+Department of Computer Science and Engineering
+Mobile: [Your Phone Number]
+Email: [Your Email Address]
+
+# ============================================================================
+# EMAIL TEMPLATE 2: Sending to HOD/Department
+# ============================================================================
+
+SUBJECT: Project Report Submission - Final Year B.Tech CSE
+
+Respected Sir/Madam,
+
+I am [Your Name], a final year B.Tech student from the Department of Computer Science and Engineering (Hall Ticket No: [Roll Number]).
+
+I am pleased to submit my final year project report titled "AI-Driven Personalized Travel Health Advisory System" for departmental review and record.
+
+Project Summary:
+The project focuses on developing an intelligent travel health management system powered by artificial intelligence and machine learning. The system provides personalized health advisories, disease risk predictions, and comprehensive travel health information using advanced RAG (Retrieval-Augmented Generation) technology.
+
+Technical Implementation:
+• Backend: Flask 3.0.0, Python 3.12
+• AI/ML: Random Forest models (85-88% accuracy)
+• Technologies: LangChain, ChromaDB, Scikit-learn
+• Features: Weather prediction, disease outbreak tracking, health advisory generation
+
+The attached report contains:
+- Complete documentation (80 pages)
+- System design and architecture
+- Implementation details with code snippets
+- Testing results and performance analysis
+- Future scope and conclusions
+
+Guide: [Guide Name], Assistant Professor, CSE Department
+
+I request you to kindly review the report and provide your valuable suggestions.
+
+Thank you for your support.
+
+Yours sincerely,
+[Your Name]
+Hall Ticket No: [Roll Number]
+B.Tech CSE, Final Year
+Contact: [Phone] | [Email]
+
+# ============================================================================
+# EMAIL TEMPLATE 3: Sending to External Examiner
+# ============================================================================
+
+SUBJECT: Final Year Project Documentation - AI-Driven Travel Health Advisory System
+
+Dear [Examiner Name],
+
+Greetings!
+
+I am Sudheer Gandham, a final year B.Tech Computer Science and Engineering student at [College Name], affiliated with JNTU Hyderabad.
+
+I am submitting my project documentation for your evaluation as part of the final year project assessment process.
+
+Project Title: AI-Driven Personalized Travel Health Advisory System
+
+Project Overview:
+This project addresses the critical need for intelligent, personalized travel health management by leveraging cutting-edge AI/ML technologies. The system combines predictive analytics, knowledge retrieval, and personalized assessment to help travelers make informed health decisions.
+
+Technical Contributions:
+1. Implemented multiple ML models (Random Forest Classifier/Regressor) achieving 85-88% accuracy
+2. Developed RAG-based AI system using LangChain and ChromaDB for intelligent information retrieval
+3. Created real-time disease outbreak tracking and prediction system
+4. Integrated weather forecasting and natural disaster risk assessment
+5. Built comprehensive web application using Flask framework
+
+The attached report follows JNTU project documentation guidelines and includes:
+• Complete 80-page detailed report
+• System architecture and design diagrams
+• Implementation methodology
+• Testing and validation results
+• Source code documentation
+
+I am available for project demonstration and viva voce examination at your convenience.
+
+Thank you for your time and consideration.
+
+Best regards,
+Sudheer Gandham
+Hall Ticket No: [Roll Number]
+Department: Computer Science and Engineering
+College: [College Name]
+Guide: [Guide Name]
+Mobile: [Phone Number]
+Email: [Email Address]
+
+# ============================================================================
+# EMAIL TEMPLATE 4: Professional/Formal Industry Format
+# ============================================================================
+
+SUBJECT: Academic Project Documentation - AI/ML Based Travel Health System
+
+Dear [Recipient Name],
+
+I hope this message finds you well.
+
+Please find attached the comprehensive documentation for my final year B.Tech project on "AI-Driven Personalized Travel Health Advisory System."
+
+EXECUTIVE SUMMARY:
+The project delivers an intelligent platform that provides personalized travel health recommendations using advanced AI/ML algorithms. The system successfully integrates:
+- Predictive models for weather, disease outbreaks, and environmental risks
+- RAG (Retrieval-Augmented Generation) technology for intelligent query responses
+- Real-time data integration from multiple health and weather APIs
+- User-friendly web interface for travelers worldwide
+
+TECHNICAL STACK:
+Backend: Python 3.12, Flask 3.0.0
+AI/ML: LangChain, ChromaDB, Scikit-learn, Sentence Transformers
+Models: Random Forest (85-88% accuracy across 4 prediction tasks)
+Frontend: HTML5, CSS3, JavaScript (ES6+)
+Database: Vector DB (ChromaDB) for knowledge base
+
+DOCUMENT CONTENTS:
+📄 Complete 80-page project report
+📊 System architecture and design diagrams
+💻 Implementation details and code documentation
+🧪 Comprehensive testing results
+📈 Performance analysis and benchmarks
+
+The documentation adheres to JNTU university standards and includes all required components for academic evaluation.
+
+Should you require any additional information, clarification, or project demonstration, please feel free to reach out.
+
+Attachments:
+• JNTU_Project_Report_Travel_Health_Advisory_System.docx
+
+Thank you for your time and consideration.
+
+Warm regards,
+Sudheer Gandham
+B.Tech Computer Science and Engineering
+[College Name] | JNTU Hyderabad
+📧 [Your Email]
+📱 [Your Phone]
+🔗 GitHub: github.com/Sudheer-Gandham/AI-Driven-Personalized-Travel-Health-advisory-system
+
+# ============================================================================
+# EMAIL TEMPLATE 5: Short Format (Quick Submission)
+# ============================================================================
+
+SUBJECT: Project Report Submission - [Your Roll Number]
+
+Dear Sir/Madam,
+
+Please find attached my final year B.Tech project report titled "AI-Driven Personalized Travel Health Advisory System" for your review.
+
+Student: Sudheer Gandham
+Roll No: [Your Roll Number]
+Department: CSE
+Guide: [Guide Name]
+
+The 80-page report includes complete documentation as per JNTU guidelines.
+
+Thank you.
+
+Regards,
+Sudheer Gandham
+[Roll Number] | CSE
+Mobile: [Phone]
+
+# ============================================================================
+# ATTACHMENT NAMING GUIDELINES
+# ============================================================================
+
+Recommended File Names:
+1. RollNumber_ProjectReport_CSE_2024-25.docx
+2. [YourName]_FinalYearProject_AIHealthAdvisory.docx
+3. JNTU_ProjectReport_[RollNumber]_TravelHealthSystem.docx
+4. CSE_FinalProject_SudheerGandham_[RollNumber].docx
+
+Example: 
+20R01A05G8_ProjectReport_CSE_2024-25.docx
+
+# ============================================================================
+# BEST PRACTICES FOR SENDING
+# ============================================================================
+
+✅ DO:
+- Use professional email subject line
+- Address recipient properly (Dear Sir/Madam, Respected)
+- Mention your hall ticket number
+- Include project title clearly
+- List key highlights briefly
+- Use proper email signature
+- Check attachment before sending
+- Send from your institutional/professional email
+- Compress large files if needed (under 25 MB)
+- Follow up after 2-3 days if no response
+
+❌ DON'T:
+- Use casual language
+- Send without subject line
+- Forget to attach the file
+- Send from unprofessional email addresses
+- Use generic subject like "Project Report"
+- Send without proofreading
+- Attach corrupted or password-protected files
+- Send too large files (>25 MB) - use cloud links instead
+
+# ============================================================================
+# CLOUD STORAGE SHARING (Alternative for Large Files)
+# ============================================================================
+
+If file size exceeds email limits:
+
+Option 1: Google Drive
+"The project report document is available at the following link:
+https://drive.google.com/file/d/[FILE_ID]/view?usp=sharing
+Access: View-only | Size: [File Size] | Valid: [Duration]"
+
+Option 2: OneDrive
+"Please access the project documentation here:
+https://1drv.ms/w/[SHARE_CODE]
+The document is available for download and review."
+
+Option 3: GitHub Repository
+"The complete project including documentation is available at:
+https://github.com/Sudheer-Gandham/AI-Driven-Personalized-Travel-Health-advisory-system
+File: JNTU_Project_Report_Travel_Health_Advisory_System.docx"
+
+# ============================================================================
+# EMAIL SIGNATURE FORMAT
+# ============================================================================
+
+Professional Signature Format:
+
+---
+Sudheer Gandham
+B.Tech | Computer Science and Engineering
+Hall Ticket No: [Your Roll Number]
+[College Name]
+Affiliated to: JNTU Hyderabad
+
+📧 Email: [your.email@domain.com]
+📱 Mobile: +91-[Your Phone Number]
+🔗 LinkedIn: linkedin.com/in/[your-profile]
+💻 GitHub: github.com/Sudheer-Gandham
+---
+
+Alternative Minimal Signature:
+
+---
+Sudheer Gandham | CSE | [Roll Number]
+[College Name] | JNTU Hyderabad
+📧 [Email] | 📱 [Phone]
+---
+
+# ============================================================================
+# FOLLOW-UP EMAIL TEMPLATE (If No Response)
+# ============================================================================
+
+SUBJECT: Follow-up: Project Report Submission - [Roll Number]
+
+Dear [Recipient Name],
+
+I hope this email finds you well.
+
+I am writing to follow up on my previous email dated [Date] regarding the submission of my final year project report titled "AI-Driven Personalized Travel Health Advisory System."
+
+I wanted to ensure that you received the documentation and check if there are any additional requirements or clarifications needed from my end.
+
+I remain available for any queries or project demonstration at your convenience.
+
+Thank you for your time and consideration.
+
+Best regards,
+Sudheer Gandham
+[Roll Number] | CSE
+[Contact Details]
+
+# ============================================================================
+# MULTIPLE RECIPIENTS FORMAT
+# ============================================================================
+
+To: [guide.email@college.edu]
+Cc: [hod.email@college.edu], [coordinator.email@college.edu]
+Bcc: [your.backup.email@domain.com]
+
+SUBJECT: Project Report Submission - Final Year B.Tech CSE
+
+Dear Dr. [Guide Name],
+
+CC: Dr. [HOD Name], Prof. [Coordinator Name]
+
+[Email body follows template 1 or 2]
+
+---
+
+Notes:
+- Primary recipient: Project Guide
+- CC: HOD, Project Coordinator, External Examiner (if applicable)
+- BCC: Your personal email for record keeping
+
+# ============================================================================
